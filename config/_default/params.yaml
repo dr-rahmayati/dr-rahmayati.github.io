@@ -13,7 +13,7 @@ hugoblox:
   # ────────────────────────────────────────────────────────────────────────────
   identity:
     # Site name - shown in navbar, footer, copyright, and browser title by default
-    name: "Dr. Rahmayati, M.E.I."
+    name: "Assoc. Prof. Dr. Rahmayati, S.E.I.,M.E.I"
     # Legal entity for copyright notices (defaults to name if not set)
     organization: ""
     # Schema.org type for structured data
@@ -21,7 +21,7 @@ hugoblox:
     # Short tagline displayed on your site
     tagline: ""
     # Site meta description for search engines and social sharing
-    description: "Profil akademik Dr. Rahmayati, M.E.I., dosen tetap dan Kepala Program Studi Manajemen Bisnis Syariah, Universitas Muhammadiyah Sumatera Utara."
+    description: "Profil akademik Assoc. Prof. Dr. Rahmayati, S.E.I.,M.E.I., dosen tetap dan Kepala Program Studi Manajemen Bisnis Syariah, Universitas Muhammadiyah Sumatera Utara."
     # Social accounts (used for meta tags like Twitter Cards)
     social:
       twitter: "" # Twitter/X handle for Twitter Cards (without @)
