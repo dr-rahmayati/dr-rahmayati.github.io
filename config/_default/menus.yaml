@@ -11,3 +11,6 @@ main:
   - name: Publikasi
     url: publikasi/
     weight: 40
+  - name: Daftar karya
+    url: karya/
+    weight: 50
