@@ -27,20 +27,7 @@ sections:
     design:
       columns: '1'
   - block: markdown
-    content:
-      title: "Pengabdian kepada masyarakat"
-      text: |-
-        Ketua pada kegiatan pengabdian Program KKN Internasional 2025 di Thailand.
-    design:
-      columns: '1'
-  - block: markdown
-    content:
-      title: "Catatan sumber"
-      text: |-
-        Tiga daftar berikutnya disalin dari laman dosen PDDikti (diakses 21 Desember 2026) menurut judul dan tahun yang tercatat di sana. Daftar karya terbit lengkap ada di halaman Daftar karya.
-    design:
-      columns: '1'
-  - block: markdown
+  
     content:
       title: "Penelitian tercatat di PDDikti (10)"
       text: |-
