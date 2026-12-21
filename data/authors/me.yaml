@@ -3,7 +3,7 @@ schema: hugoblox/author/v1
 slug: me
 is_owner: true
 name:
-  display: Dr. Rahmayati, M.E.I.
+  display: Assoc. Prof. Dr. Rahmayati, S.E.I.,M.E.I
   given: Rahmayati
 role: Dosen Tetap dan Kepala Program Studi Manajemen Bisnis Syariah
 bio: |
