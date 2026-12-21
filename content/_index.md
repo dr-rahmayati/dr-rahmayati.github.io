@@ -38,7 +38,7 @@ sections:
     content:
       title: "Kontak"
       text: |-
-        Program Studi Perbankan Syariah  
+        Program Studi Manajemen Bisnis Syariah  
         Universitas Muhammadiyah Sumatera Utara  
         Jl. Kapten Mukhtar Basri No. 3, Medan
     design:
