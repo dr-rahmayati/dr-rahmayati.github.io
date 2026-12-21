@@ -13,7 +13,7 @@ sections:
       text: |-
         27 artikel jurnal, 11 makalah prosiding, serta 12 buku dan *book chapter*.
 
-        Jumlah karya menurut CV per 18 November 2026. Google Scholar mencatat 1.639 sitasi, indeks-h 21, dan indeks-i10 26 per 21 Desember 2026. Daftar di bawah memuat karya pilihan.
+        Google Scholar mencatat 1.639 sitasi, indeks-h 21, dan indeks-i10 26 per 21 Desember 2026. Daftar di bawah memuat karya pilihan.
     design:
       columns: '1'
   - block: collection
