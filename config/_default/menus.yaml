@@ -1,0 +1,13 @@
+main:
+  - name: Beranda
+    url: /
+    weight: 10
+  - name: Karier
+    url: karier/
+    weight: 20
+  - name: Penelitian
+    url: penelitian/
+    weight: 30
+  - name: Publikasi
+    url: publikasi/
+    weight: 40

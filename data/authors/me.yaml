@@ -1,0 +1,107 @@
+# Profil utama. Sumber: CV 18 November 2026; bidang minat dari Google Scholar dan SINTA.
+schema: hugoblox/author/v1
+slug: me
+is_owner: true
+name:
+  display: Dr. Rahmayati, M.E.I.
+  given: Rahmayati
+role: Dosen Tetap dan Kepala Program Studi Perbankan Syariah
+bio: |
+  Dosen tetap dan Kepala Program Studi Perbankan Syariah di Universitas Muhammadiyah Sumatera Utara (UMSU), Medan. Anggota Komite Audit dan Komite Pemantau Risiko PT Bank Sumut sebagai pihak independen.
+
+  Sekitar tujuh tahun bekerja di PT Bank BRI Syariah, dari bagian operasional hingga pembiayaan. Mengajar sejak 2014 dan menjalankan peran pengawasan di PT Bank Sumut sejak 2019.
+
+affiliations:
+  - name: Universitas Muhammadiyah Sumatera Utara
+    url: https://umsu.ac.id/
+
+links:
+  - icon: academicons/google-scholar
+    url: https://scholar.google.com/citations?user=OcYC41gAAAAJ&hl=id
+    label: Google Scholar
+  - icon: academicons/scopus
+    url: https://www.scopus.com/authid/detail.uri?authorId=58110884600
+    label: Scopus
+  - icon: hero/academic-cap
+    url: https://sinta.kemdiktisaintek.go.id/authors/profile/6712815
+    label: SINTA
+
+interests:
+  - Perbankan syariah
+  - Ekonomi Islam
+  - Keuangan Islam
+  - Audit
+  - Tata kelola perusahaan
+
+# Sumber hanya mencantumkan tahun, jadi tanggal ditulis sebagai tahun saja.
+education:
+  - degree: "Doktor (S3), Ekonomi Syariah"
+    institution: "Program Pascasarjana Universitas Islam Negeri Sumatera Utara, Medan"
+    year: 2016–2018
+    start: "2016"
+    end: "2018"
+  - degree: "Magister Ekonomi Islam (S2)"
+    institution: "Program Pascasarjana Universitas Islam Negeri Sumatera Utara, Medan"
+    year: 2013–2015
+    start: "2013"
+    end: "2015"
+  - degree: "Sarjana Ekonomi Islam (S1)"
+    institution: "Fakultas Syariah, Institut Agama Islam Negeri Sumatera Utara, Medan"
+    year: 2007–2012
+    start: "2007"
+    end: "2012"
+
+experience:
+  - role: "Kepala Program Studi Perbankan Syariah"
+    org: "UMSU"
+    start: "2021"
+    summary: "Penyelenggaraan akademik, kurikulum, penjaminan mutu, dan kerja sama program studi."
+  - role: "Anggota Tim Percepatan Guru Besar dan Lektor Kepala"
+    org: "UMSU"
+    start: "2020"
+    summary: "Pendampingan pengusulan jabatan akademik dosen."
+  - role: "Anggota Komite Audit dan Komite Pemantau Risiko"
+    org: "PT Bank Sumut"
+    start: "2019"
+    summary: "Pihak independen. Menelaah laporan keuangan, efektivitas audit internal dan eksternal, kepatuhan terhadap ketentuan OJK, serta profil risiko bank."
+  - role: "Dosen Tetap"
+    org: "UMSU"
+    start: "2016"
+    summary: "Pendidikan, penelitian, dan pengabdian kepada masyarakat di bidang ekonomi dan perbankan syariah."
+  - role: "Dosen Tamu"
+    org: "Universitas Islam Negeri Sumatera Utara"
+    start: "2014"
+    summary: "Mata kuliah bidang ekonomi dan perbankan syariah."
+  - role: "Financing Officer"
+    org: "PT Bank BRI Syariah"
+    start: "2015"
+    end: "2018"
+    summary: "Pemasaran produk bank serta pemantauan produk yang telah dipasarkan."
+  - role: "Operational Officer"
+    org: "PT Bank BRI Syariah"
+    start: "2011"
+    end: "2014"
+    summary: "Layanan nasabah, penjelasan produk, dan penyelesaian keluhan."
+
+# Dipakai blok resume-awards untuk menampilkan sertifikasi.
+awards:
+  - title: "Manajemen Risiko Perbankan Jenjang 6"
+    awarder: "BSMR"
+    date: "2024"
+    icon: hero/check-badge
+  - title: "Manajemen Risiko Perbankan Jenjang 4 dan 5"
+    awarder: "BSMR"
+    date: "2022"
+    icon: hero/check-badge
+  - title: "Qualified Internal Auditor (QIA)"
+    awarder: "Yayasan Pendidikan Internal Audit"
+    date: "2022"
+    icon: hero/check-badge
+  - title: "Certification in Audit Committee Practices (CACP)"
+    awarder: "Ikatan Komite Audit Indonesia"
+    date: "2021"
+    icon: hero/check-badge
+  - title: "Certified Enterprise Risk Analyst (CERA)"
+    awarder: "Academy of Finance and Management (AAFM) Australia"
+    date: "2020"
+    icon: hero/check-badge

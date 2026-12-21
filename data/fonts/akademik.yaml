@@ -1,0 +1,26 @@
+# Sama dengan paket "academic" HugoBlox, tetapi dengan ketebalan huruf yang tersedia.
+# Paket aslinya meminta 100..900 sehingga Google Fonts menolak (400).
+hugoblox:
+  meta:
+    format: "hugoblox-font@1"
+    name: "Akademik"
+    style: "serif"
+  families:
+    heading: "Lora"
+    body: "Source Serif 4"
+    code: "Source Code Pro"
+  weights:
+    heading: [500, 600, 700]
+    body: [400, 600, 700]
+    code: [400]
+  leading:
+    heading: 1.2
+    body: 1.7
+    code: 1.5
+  tracking:
+    heading: "0"
+    body: "0"
+  variable:
+    heading: false
+    body: false
+    code: false
