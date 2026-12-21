@@ -5,13 +5,6 @@ type: landing
 sections:
   - block: markdown
     content:
-      title: "Karya terbit tercatat di PDDikti"
-      text: |-
-        Daftar ini disalin dari laman dosen PDDikti (diakses 21 Desember 2026) dan ditampilkan apa adanya, termasuk judul yang tercatat ganda. Judul pada laman Publikasi dilengkapi penulis dan nama jurnal; daftar di sini hanya memuat judul, jenis karya, dan tahun menurut PDDikti.
-    design:
-      columns: '1'
-  - block: markdown
-    content:
       title: "Prosiding seminar nasional (3)"
       text: |-
         - **2020.** OPTIMALISASI SKEMA BAGI HASIL SEBAGAI SOLUSI PEMBIAYAAN BERDASARKAN PRINSIP BAGI HASIL BANK SYARIAH DI INDONESIA
